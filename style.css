@@ -1,0 +1,39 @@
+body{
+    color: rgb(10, 10, 10);
+    font-size: 22px;
+    
+}
+
+.center{
+    margin-left: 600px;
+}
+.kok{
+    margin-left: 720px;
+}
+
+.ww{
+    margin-left: 650px;
+}
+
+section{
+    margin-left: 800px;
+}
+
+img{
+    margin: 40px;
+    width: 350px;
+}
+
+.contacts{
+    padding-left: 770px;
+}
+
+.email{
+    color: #264070ee;
+}
+.phone{
+    color: rgb(14, 190, 87);
+}
+.tg{
+    color: rgb(218, 188, 18);
+}
